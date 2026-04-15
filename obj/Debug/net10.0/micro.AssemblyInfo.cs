@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("micro")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6d59649a6d70d819e578e1a622a25a4bc5c92267")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d6c4a8125877c3f18c9cefaf656d6df904d7a87")]
 [assembly: System.Reflection.AssemblyProductAttribute("micro")]
 [assembly: System.Reflection.AssemblyTitleAttribute("micro")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
